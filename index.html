@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fruit Ninja Style | Enhanced</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="heading"><div><p class="eyebrow">VIBE CODING • ENHANCED EDITION</p><h1>FRUIT SLICE</h1></div><span class="badge">ARCADE / 02</span></header>
+    <section class="panel" aria-label="Fruit slicing arcade game">
+      <div class="panel-top"><span>SCORE <strong id="score">0</strong></span><span>TIME <strong id="timer">60</strong>s</span><span id="status" aria-live="polite">READY</span></div>
+      <div class="play-area">
+        <canvas id="game" width="960" height="540" aria-label="Fruit slicing playfield"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="card"><div class="symbol" aria-hidden="true">✦</div><h2 id="overlayTitle">READY TO SLICE?</h2><p id="overlayText">Hold the mouse button and drag across flying fruit to slice it. Follow each fruit's arc!</p><button id="startButton" type="button">START GAME →</button></div>
+        </div>
+      </div>
+      <div class="footer"><div class="controls"><kbd>CLICK + DRAG</kbd><span>SLICE FRUIT</span></div><button id="pauseButton" class="secondary" type="button" disabled>Ⅱ PAUSE</button><button id="muteButton" class="secondary" type="button" aria-pressed="false">♪ SOUND ON</button><button id="restartButton" class="secondary" type="button">↻ RESTART</button></div>
+    </section>
+    <p class="hint">Hold and drag to slice fruit. Avoid black bombs! Press P to pause. You have 60 seconds.</p>
+  </main>
+</body>
+</html>
